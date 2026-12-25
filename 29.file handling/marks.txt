@@ -1,0 +1,11 @@
+maths: 80
+science: 90
+sst: 80
+figma: 56
+python: 7
+c: 78
+
+Total marks: 391
+Best of 5: 384
+Percentage: 76.8%
+python class

@@ -1,0 +1,19 @@
+import json
+import csv
+with open("data.json","r")as file:
+    data=json.load(file)
+    headers=[]
+    remaining_rows=[]
+    for i in data[0].keys():
+        headers.append(i)
+    for j in data:
+        val=[]
+    for k in j.values():
+        val.append(k)
+    remaining_rows.append(val)
+print(headers)
+print(remaining_rows)
+with open('output.csv','w',encoding='utf-8', newline='')as csv_file:
+    write=csv.writer(csv_file) #yahan write ke andar refrence agya hai write ekh pointer hai toh uska refrence leke humko aise likhna padhta hai write.writerows i.e write ka refrence deke
+    write.writerow(headers)
+    write.writerows(remaining_rows)
